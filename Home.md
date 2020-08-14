@@ -5,7 +5,7 @@ Must
 - [x] creo test
 - [x] creo val
 - [ ] creo add
-- [ ] creo all
+- [x] creo all
 
 Optional
 - [ ] logging
