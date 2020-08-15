@@ -5,7 +5,7 @@ Must
 - [x] creo test
 - [x] creo val
 - [ ] creo add
-  - [ ] Use https://docs.rs/toml_edit/0.2.0/toml_edit/struct.Array.html
+  - [ ] Use https://docs.rs/crate/toml_edit/0.2.0
 - [x] creo all
 
 Optional
