@@ -10,3 +10,5 @@ Must
 
 Optional
 - [ ] logging
+- [ ] Elimination by TL
+- [ ] Caching execution result
