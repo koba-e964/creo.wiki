@@ -5,7 +5,7 @@ Must
 - [x] creo test
 - [x] creo val
 - [ ] creo add
-  - [ ] Use https://docs.rs/crate/toml_edit/0.2.0
+  - [ ] Use https://docs.rs/toml_edit/latest/toml_edit/index.html
 - [x] creo all
 
 Optional
