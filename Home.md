@@ -11,4 +11,5 @@ Must
 Optional
 - [ ] logging
 - [ ] Elimination by TL
+- [ ] Integration testing using https://crates.io/crates/assert_cmd
 - [ ] Caching execution result
